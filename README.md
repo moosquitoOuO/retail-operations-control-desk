@@ -97,3 +97,11 @@ This is an educational local snapshot, not a production AP or inventory system. 
 - Generated Excel operations reports with formula-backed KPIs, charts, and CSV/JSON exports; validated a synthetic 83-record dataset and tested repeat ingestion and quantity/price mismatches through the CLI.
 
 Avoid claiming employer deployment, payments processed, actual savings, or authorship of any component you cannot explain. This starter project was AI-assisted.
+
+## Automated verification
+The repository includes a push/pull-request GitHub Actions workflow that runs the CLI regression suite and a separate fresh end-to-end smoke test on public Ubuntu runners (Python 3.10 and 3.12). It uses only the checked-in fictional data, no secrets, external production systems or scheduled runs. To run its checks locally:
+```sh
+python -m unittest discover -s tests -v
+python scripts/verify_demo.py
+```
+The smoke test creates a temporary database, asserts first-load and replay counts, checks financial totals in integer cents, verifies SQLite integrity, and independently opens the newly generated XLSX to inspect sheet structure, formulas, cached values and charts. The workflow configuration alone does not demonstrate a successful GitHub Actions run; check the repository's Actions tab for actual run status.
