@@ -1,0 +1,3 @@
+﻿Event,UTC Recorded,Invoice,Snapshot SHA-256,Decision,Reviewer,Note
+1,2026-12-24 04:51:25,I03,4e5b660abe79f00bcf025699f0af223a8b1f7729966b1e585277c3393f24e748,hold,demo-reviewer,Short receipt: reconcile against delivery evidence; do not release.
+2,2026-12-24 04:51:25,I04,63561926ea512a52be2b0344f54e33123f92014d524a81e8b46082177fd2a805,release,demo-reviewer,Illustrative override only: fictional price discrepancy reviewed; no payment authorized.

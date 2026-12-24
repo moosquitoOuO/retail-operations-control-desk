@@ -1,0 +1,5 @@
+﻿SKU,Product,Opening,Received,Sold,On hand,Reorder point,Action
+A,Notebook,30,125,70,85,15,OK
+B,Mailing box,10,110,115,5,20,REORDER
+C,Shelf label,20,90,87,23,15,OK
+D,Paper bag,0,40,35,5,10,REORDER

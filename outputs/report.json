@@ -1,0 +1,686 @@
+{
+  "summary": {
+    "invoice_count": 15,
+    "status_counts": {
+      "MATCHED": 4,
+      "REVIEW_HELD": 1,
+      "REVIEW_RELEASED": 1,
+      "EXCEPTION": 9
+    },
+    "invoice_total_cents": 54465,
+    "exception_total_cents": 34565,
+    "flags": {
+      "BILLED_EXCEEDS_RECEIVED": 4,
+      "UNIT_PRICE_MISMATCH": 2,
+      "SUPPLIER_MISMATCH": 1,
+      "NO_RECEIPT": 1,
+      "BILLED_EXCEEDS_ORDERED": 3,
+      "OVER_RECEIPT": 1,
+      "SKU_MISMATCH": 1,
+      "DUPLICATE_SUPPLIER_REFERENCE": 2
+    },
+    "below_reorder_count": 2,
+    "ingestion_runs": 2,
+    "review_events": 2
+  },
+  "invoices": [
+    {
+      "invoice_id": "I01",
+      "invoice_date": "2026-10-05",
+      "supplier": "Northwind Stationery (fictional)",
+      "supplier_ref": "REF01",
+      "amount_cents": 11750,
+      "flags": [],
+      "status": "MATCHED",
+      "snapshot": "b84fc779a99122ee73492b6721d386b8036eca52a52958a0040264c172be4263",
+      "lines": [
+        {
+          "invoice_id": "I01",
+          "invoice_date": "2026-10-05",
+          "supplier_id": "S01",
+          "supplier_ref": "REF01",
+          "supplier": "Northwind Stationery (fictional)",
+          "line_no": 1,
+          "po_id": "P01",
+          "po_line": 1,
+          "sku": "A",
+          "qty": 50,
+          "unit_cents": 235,
+          "ordered_sku": "A",
+          "ordered_qty": 50,
+          "ordered_unit_cents": 235,
+          "ordered_supplier": "S01",
+          "received": 50,
+          "billed": 50,
+          "reference_count": 1,
+          "flags": [],
+          "amount_cents": 11750
+        }
+      ]
+    },
+    {
+      "invoice_id": "I02",
+      "invoice_date": "2026-10-05",
+      "supplier": "Cedar Coast Packaging (fictional)",
+      "supplier_ref": "REF02",
+      "amount_cents": 4400,
+      "flags": [],
+      "status": "MATCHED",
+      "snapshot": "223e950aca694ffdae5994a0ceacc103e67cefe7e7abf617bea606aa74c5aa33",
+      "lines": [
+        {
+          "invoice_id": "I02",
+          "invoice_date": "2026-10-05",
+          "supplier_id": "S02",
+          "supplier_ref": "REF02",
+          "supplier": "Cedar Coast Packaging (fictional)",
+          "line_no": 1,
+          "po_id": "P02",
+          "po_line": 1,
+          "sku": "B",
+          "qty": 40,
+          "unit_cents": 110,
+          "ordered_sku": "B",
+          "ordered_qty": 40,
+          "ordered_unit_cents": 110,
+          "ordered_supplier": "S02",
+          "received": 40,
+          "billed": 40,
+          "reference_count": 1,
+          "flags": [],
+          "amount_cents": 4400
+        }
+      ]
+    },
+    {
+      "invoice_id": "I03",
+      "invoice_date": "2026-10-05",
+      "supplier": "Cedar Coast Packaging (fictional)",
+      "supplier_ref": "REF03",
+      "amount_cents": 6600,
+      "flags": [
+        "BILLED_EXCEEDS_RECEIVED"
+      ],
+      "status": "REVIEW_HELD",
+      "snapshot": "4e5b660abe79f00bcf025699f0af223a8b1f7729966b1e585277c3393f24e748",
+      "lines": [
+        {
+          "invoice_id": "I03",
+          "invoice_date": "2026-10-05",
+          "supplier_id": "S02",
+          "supplier_ref": "REF03",
+          "supplier": "Cedar Coast Packaging (fictional)",
+          "line_no": 1,
+          "po_id": "P03",
+          "po_line": 1,
+          "sku": "B",
+          "qty": 60,
+          "unit_cents": 110,
+          "ordered_sku": "B",
+          "ordered_qty": 60,
+          "ordered_unit_cents": 110,
+          "ordered_supplier": "S02",
+          "received": 35,
+          "billed": 60,
+          "reference_count": 1,
+          "flags": [
+            "BILLED_EXCEEDS_RECEIVED"
+          ],
+          "amount_cents": 6600
+        }
+      ]
+    },
+    {
+      "invoice_id": "I04",
+      "invoice_date": "2026-10-05",
+      "supplier": "Orchard Shelf Supply (fictional)",
+      "supplier_ref": "REF04",
+      "amount_cents": 2850,
+      "flags": [
+        "UNIT_PRICE_MISMATCH"
+      ],
+      "status": "REVIEW_RELEASED",
+      "snapshot": "63561926ea512a52be2b0344f54e33123f92014d524a81e8b46082177fd2a805",
+      "lines": [
+        {
+          "invoice_id": "I04",
+          "invoice_date": "2026-10-05",
+          "supplier_id": "S03",
+          "supplier_ref": "REF04",
+          "supplier": "Orchard Shelf Supply (fictional)",
+          "line_no": 1,
+          "po_id": "P04",
+          "po_line": 1,
+          "sku": "C",
+          "qty": 30,
+          "unit_cents": 95,
+          "ordered_sku": "C",
+          "ordered_qty": 30,
+          "ordered_unit_cents": 75,
+          "ordered_supplier": "S03",
+          "received": 30,
+          "billed": 30,
+          "reference_count": 1,
+          "flags": [
+            "UNIT_PRICE_MISMATCH"
+          ],
+          "amount_cents": 2850
+        }
+      ]
+    },
+    {
+      "invoice_id": "I05",
+      "invoice_date": "2026-10-05",
+      "supplier": "Cedar Coast Packaging (fictional)",
+      "supplier_ref": "REF05",
+      "amount_cents": 4700,
+      "flags": [
+        "SUPPLIER_MISMATCH"
+      ],
+      "status": "EXCEPTION",
+      "snapshot": "b3481bbdb2c6e96d4123cd51eca56de070d8843d43c45d5b9fc407b23a8e3421",
+      "lines": [
+        {
+          "invoice_id": "I05",
+          "invoice_date": "2026-10-05",
+          "supplier_id": "S02",
+          "supplier_ref": "REF05",
+          "supplier": "Cedar Coast Packaging (fictional)",
+          "line_no": 1,
+          "po_id": "P05",
+          "po_line": 1,
+          "sku": "A",
+          "qty": 20,
+          "unit_cents": 235,
+          "ordered_sku": "A",
+          "ordered_qty": 20,
+          "ordered_unit_cents": 235,
+          "ordered_supplier": "S01",
+          "received": 20,
+          "billed": 20,
+          "reference_count": 1,
+          "flags": [
+            "SUPPLIER_MISMATCH"
+          ],
+          "amount_cents": 4700
+        }
+      ]
+    },
+    {
+      "invoice_id": "I06",
+      "invoice_date": "2026-10-05",
+      "supplier": "Orchard Shelf Supply (fictional)",
+      "supplier_ref": "REF06",
+      "amount_cents": 1250,
+      "flags": [
+        "BILLED_EXCEEDS_RECEIVED",
+        "NO_RECEIPT"
+      ],
+      "status": "EXCEPTION",
+      "snapshot": "e8293db83540edbf9314f7eed2a93294428764db3adcddb706a295f269c4b73e",
+      "lines": [
+        {
+          "invoice_id": "I06",
+          "invoice_date": "2026-10-05",
+          "supplier_id": "S03",
+          "supplier_ref": "REF06",
+          "supplier": "Orchard Shelf Supply (fictional)",
+          "line_no": 1,
+          "po_id": "P06",
+          "po_line": 1,
+          "sku": "D",
+          "qty": 50,
+          "unit_cents": 25,
+          "ordered_sku": "D",
+          "ordered_qty": 50,
+          "ordered_unit_cents": 25,
+          "ordered_supplier": "S03",
+          "received": 0,
+          "billed": 50,
+          "reference_count": 1,
+          "flags": [
+            "NO_RECEIPT",
+            "BILLED_EXCEEDS_RECEIVED"
+          ],
+          "amount_cents": 1250
+        }
+      ]
+    },
+    {
+      "invoice_id": "I07",
+      "invoice_date": "2026-11-05",
+      "supplier": "Northwind Stationery (fictional)",
+      "supplier_ref": "REF07",
+      "amount_cents": 3525,
+      "flags": [
+        "BILLED_EXCEEDS_ORDERED",
+        "OVER_RECEIPT"
+      ],
+      "status": "EXCEPTION",
+      "snapshot": "5ba0eceacbf9653c327b2b662a94114e624e2e792097496f3af9d4f0db54971f",
+      "lines": [
+        {
+          "invoice_id": "I07",
+          "invoice_date": "2026-11-05",
+          "supplier_id": "S01",
+          "supplier_ref": "REF07",
+          "supplier": "Northwind Stationery (fictional)",
+          "line_no": 1,
+          "po_id": "P07",
+          "po_line": 1,
+          "sku": "A",
+          "qty": 15,
+          "unit_cents": 235,
+          "ordered_sku": "A",
+          "ordered_qty": 10,
+          "ordered_unit_cents": 235,
+          "ordered_supplier": "S01",
+          "received": 15,
+          "billed": 15,
+          "reference_count": 1,
+          "flags": [
+            "BILLED_EXCEEDS_ORDERED",
+            "OVER_RECEIPT"
+          ],
+          "amount_cents": 3525
+        }
+      ]
+    },
+    {
+      "invoice_id": "I08",
+      "invoice_date": "2026-11-05",
+      "supplier": "Cedar Coast Packaging (fictional)",
+      "supplier_ref": "REF08",
+      "amount_cents": 2750,
+      "flags": [
+        "SKU_MISMATCH"
+      ],
+      "status": "EXCEPTION",
+      "snapshot": "42611c4e8bd62a2bab99362be5ec2aa09c33960f39dcf5a9e489439fb3d426ff",
+      "lines": [
+        {
+          "invoice_id": "I08",
+          "invoice_date": "2026-11-05",
+          "supplier_id": "S02",
+          "supplier_ref": "REF08",
+          "supplier": "Cedar Coast Packaging (fictional)",
+          "line_no": 1,
+          "po_id": "P08",
+          "po_line": 1,
+          "sku": "D",
+          "qty": 25,
+          "unit_cents": 110,
+          "ordered_sku": "B",
+          "ordered_qty": 25,
+          "ordered_unit_cents": 110,
+          "ordered_supplier": "S02",
+          "received": 25,
+          "billed": 25,
+          "reference_count": 1,
+          "flags": [
+            "SKU_MISMATCH"
+          ],
+          "amount_cents": 2750
+        }
+      ]
+    },
+    {
+      "invoice_id": "I09",
+      "invoice_date": "2026-11-05",
+      "supplier": "Orchard Shelf Supply (fictional)",
+      "supplier_ref": "REF09",
+      "amount_cents": 1875,
+      "flags": [],
+      "status": "MATCHED",
+      "snapshot": "05cb66783534a73aad304ea982f081a270a75132f757b0b488bec942785a5e13",
+      "lines": [
+        {
+          "invoice_id": "I09",
+          "invoice_date": "2026-11-05",
+          "supplier_id": "S03",
+          "supplier_ref": "REF09",
+          "supplier": "Orchard Shelf Supply (fictional)",
+          "line_no": 1,
+          "po_id": "P09",
+          "po_line": 1,
+          "sku": "C",
+          "qty": 25,
+          "unit_cents": 75,
+          "ordered_sku": "C",
+          "ordered_qty": 50,
+          "ordered_unit_cents": 75,
+          "ordered_supplier": "S03",
+          "received": 50,
+          "billed": 50,
+          "reference_count": 1,
+          "flags": [],
+          "amount_cents": 1875
+        }
+      ]
+    },
+    {
+      "invoice_id": "I10",
+      "invoice_date": "2026-11-05",
+      "supplier": "Northwind Stationery (fictional)",
+      "supplier_ref": "REF10",
+      "amount_cents": 4700,
+      "flags": [
+        "DUPLICATE_SUPPLIER_REFERENCE"
+      ],
+      "status": "EXCEPTION",
+      "snapshot": "b5be628aaeace510387a4f281bba537e9fec86e907b86438422f922e19cbb5b7",
+      "lines": [
+        {
+          "invoice_id": "I10",
+          "invoice_date": "2026-11-05",
+          "supplier_id": "S01",
+          "supplier_ref": "REF10",
+          "supplier": "Northwind Stationery (fictional)",
+          "line_no": 1,
+          "po_id": "P10",
+          "po_line": 1,
+          "sku": "A",
+          "qty": 20,
+          "unit_cents": 235,
+          "ordered_sku": "A",
+          "ordered_qty": 20,
+          "ordered_unit_cents": 235,
+          "ordered_supplier": "S01",
+          "received": 20,
+          "billed": 20,
+          "reference_count": 2,
+          "flags": [
+            "DUPLICATE_SUPPLIER_REFERENCE"
+          ],
+          "amount_cents": 4700
+        }
+      ]
+    },
+    {
+      "invoice_id": "I11",
+      "invoice_date": "2026-11-05",
+      "supplier": "Northwind Stationery (fictional)",
+      "supplier_ref": "REF10",
+      "amount_cents": 4700,
+      "flags": [
+        "DUPLICATE_SUPPLIER_REFERENCE"
+      ],
+      "status": "EXCEPTION",
+      "snapshot": "2fb8861e732b1bec71581e1b7b76066be9dd6dd7a252bc7063be94eec100e1c7",
+      "lines": [
+        {
+          "invoice_id": "I11",
+          "invoice_date": "2026-11-05",
+          "supplier_id": "S01",
+          "supplier_ref": "REF10",
+          "supplier": "Northwind Stationery (fictional)",
+          "line_no": 1,
+          "po_id": "P11",
+          "po_line": 1,
+          "sku": "A",
+          "qty": 20,
+          "unit_cents": 235,
+          "ordered_sku": "A",
+          "ordered_qty": 20,
+          "ordered_unit_cents": 235,
+          "ordered_supplier": "S01",
+          "received": 20,
+          "billed": 20,
+          "reference_count": 2,
+          "flags": [
+            "DUPLICATE_SUPPLIER_REFERENCE"
+          ],
+          "amount_cents": 4700
+        }
+      ]
+    },
+    {
+      "invoice_id": "I12",
+      "invoice_date": "2026-11-05",
+      "supplier": "Cedar Coast Packaging (fictional)",
+      "supplier_ref": "REF12",
+      "amount_cents": 770,
+      "flags": [
+        "BILLED_EXCEEDS_ORDERED",
+        "BILLED_EXCEEDS_RECEIVED"
+      ],
+      "status": "EXCEPTION",
+      "snapshot": "620e9f7eee67eb61a1f1f9cf741e4c44039af3cd6b22b76ef7dc664d5670fb80",
+      "lines": [
+        {
+          "invoice_id": "I12",
+          "invoice_date": "2026-11-05",
+          "supplier_id": "S02",
+          "supplier_ref": "REF12",
+          "supplier": "Cedar Coast Packaging (fictional)",
+          "line_no": 1,
+          "po_id": "P12",
+          "po_line": 1,
+          "sku": "B",
+          "qty": 7,
+          "unit_cents": 110,
+          "ordered_sku": "B",
+          "ordered_qty": 10,
+          "ordered_unit_cents": 110,
+          "ordered_supplier": "S02",
+          "received": 10,
+          "billed": 14,
+          "reference_count": 1,
+          "flags": [
+            "BILLED_EXCEEDS_RECEIVED",
+            "BILLED_EXCEEDS_ORDERED"
+          ],
+          "amount_cents": 770
+        }
+      ]
+    },
+    {
+      "invoice_id": "I13",
+      "invoice_date": "2026-11-06",
+      "supplier": "Cedar Coast Packaging (fictional)",
+      "supplier_ref": "REF13",
+      "amount_cents": 770,
+      "flags": [
+        "BILLED_EXCEEDS_ORDERED",
+        "BILLED_EXCEEDS_RECEIVED"
+      ],
+      "status": "EXCEPTION",
+      "snapshot": "8bec0532fed12ffa2d9f57e83447a2103eac5b9886467c644ab0aea9946b4426",
+      "lines": [
+        {
+          "invoice_id": "I13",
+          "invoice_date": "2026-11-06",
+          "supplier_id": "S02",
+          "supplier_ref": "REF13",
+          "supplier": "Cedar Coast Packaging (fictional)",
+          "line_no": 1,
+          "po_id": "P12",
+          "po_line": 1,
+          "sku": "B",
+          "qty": 7,
+          "unit_cents": 110,
+          "ordered_sku": "B",
+          "ordered_qty": 10,
+          "ordered_unit_cents": 110,
+          "ordered_supplier": "S02",
+          "received": 10,
+          "billed": 14,
+          "reference_count": 1,
+          "flags": [
+            "BILLED_EXCEEDS_RECEIVED",
+            "BILLED_EXCEEDS_ORDERED"
+          ],
+          "amount_cents": 770
+        }
+      ]
+    },
+    {
+      "invoice_id": "I14",
+      "invoice_date": "2026-11-09",
+      "supplier": "Orchard Shelf Supply (fictional)",
+      "supplier_ref": "REF14",
+      "amount_cents": 1950,
+      "flags": [
+        "UNIT_PRICE_MISMATCH"
+      ],
+      "status": "EXCEPTION",
+      "snapshot": "17513d20c36f6cd00c3e67e141d917019650dd4cf4ff52e9fabd544b83742554",
+      "lines": [
+        {
+          "invoice_id": "I14",
+          "invoice_date": "2026-11-09",
+          "supplier_id": "S03",
+          "supplier_ref": "REF14",
+          "supplier": "Orchard Shelf Supply (fictional)",
+          "line_no": 1,
+          "po_id": "P14",
+          "po_line": 1,
+          "sku": "C",
+          "qty": 10,
+          "unit_cents": 75,
+          "ordered_sku": "C",
+          "ordered_qty": 10,
+          "ordered_unit_cents": 75,
+          "ordered_supplier": "S03",
+          "received": 10,
+          "billed": 10,
+          "reference_count": 1,
+          "flags": [],
+          "amount_cents": 750
+        },
+        {
+          "invoice_id": "I14",
+          "invoice_date": "2026-11-09",
+          "supplier_id": "S03",
+          "supplier_ref": "REF14",
+          "supplier": "Orchard Shelf Supply (fictional)",
+          "line_no": 2,
+          "po_id": "P14",
+          "po_line": 2,
+          "sku": "D",
+          "qty": 40,
+          "unit_cents": 30,
+          "ordered_sku": "D",
+          "ordered_qty": 40,
+          "ordered_unit_cents": 25,
+          "ordered_supplier": "S03",
+          "received": 40,
+          "billed": 40,
+          "reference_count": 1,
+          "flags": [
+            "UNIT_PRICE_MISMATCH"
+          ],
+          "amount_cents": 1200
+        }
+      ]
+    },
+    {
+      "invoice_id": "I15",
+      "invoice_date": "2026-11-10",
+      "supplier": "Orchard Shelf Supply (fictional)",
+      "supplier_ref": "REF15",
+      "amount_cents": 1875,
+      "flags": [],
+      "status": "MATCHED",
+      "snapshot": "a082b1254c918e6895416478f11767335eed072be3a599a0e250ff3ef5049caf",
+      "lines": [
+        {
+          "invoice_id": "I15",
+          "invoice_date": "2026-11-10",
+          "supplier_id": "S03",
+          "supplier_ref": "REF15",
+          "supplier": "Orchard Shelf Supply (fictional)",
+          "line_no": 1,
+          "po_id": "P09",
+          "po_line": 1,
+          "sku": "C",
+          "qty": 25,
+          "unit_cents": 75,
+          "ordered_sku": "C",
+          "ordered_qty": 50,
+          "ordered_unit_cents": 75,
+          "ordered_supplier": "S03",
+          "received": 50,
+          "billed": 50,
+          "reference_count": 1,
+          "flags": [],
+          "amount_cents": 1875
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "sku": "A",
+      "name": "Notebook",
+      "opening_qty": 30,
+      "received": 125,
+      "sold": 70,
+      "on_hand": 85,
+      "reorder_point": 15
+    },
+    {
+      "sku": "B",
+      "name": "Mailing box",
+      "opening_qty": 10,
+      "received": 110,
+      "sold": 115,
+      "on_hand": 5,
+      "reorder_point": 20
+    },
+    {
+      "sku": "C",
+      "name": "Shelf label",
+      "opening_qty": 20,
+      "received": 90,
+      "sold": 87,
+      "on_hand": 23,
+      "reorder_point": 15
+    },
+    {
+      "sku": "D",
+      "name": "Paper bag",
+      "opening_qty": 0,
+      "received": 40,
+      "sold": 35,
+      "on_hand": 5,
+      "reorder_point": 10
+    }
+  ],
+  "review_events": [
+    {
+      "event_id": 1,
+      "event_at": "2026-12-24 04:51:25",
+      "invoice_id": "I03",
+      "snapshot": "4e5b660abe79f00bcf025699f0af223a8b1f7729966b1e585277c3393f24e748",
+      "decision": "hold",
+      "reviewer": "demo-reviewer",
+      "note": "Short receipt: reconcile against delivery evidence; do not release."
+    },
+    {
+      "event_id": 2,
+      "event_at": "2026-12-24 04:51:25",
+      "invoice_id": "I04",
+      "snapshot": "63561926ea512a52be2b0344f54e33123f92014d524a81e8b46082177fd2a805",
+      "decision": "release",
+      "reviewer": "demo-reviewer",
+      "note": "Illustrative override only: fictional price discrepancy reviewed; no payment authorized."
+    }
+  ],
+  "ingestion_runs": [
+    {
+      "run_id": 1,
+      "event_at": "2026-12-24 04:51:25",
+      "manifest_sha256": "9156786cbce64cb511dec8c1cfac7df4da0420baaaaa08a8e80934cf30da2fd8",
+      "inserted": 83,
+      "unchanged": 0
+    },
+    {
+      "run_id": 2,
+      "event_at": "2026-12-24 04:51:25",
+      "manifest_sha256": "9156786cbce64cb511dec8c1cfac7df4da0420baaaaa08a8e80934cf30da2fd8",
+      "inserted": 0,
+      "unchanged": 83
+    }
+  ]
+}

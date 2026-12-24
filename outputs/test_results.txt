@@ -1,0 +1,15 @@
+test_conflict_rolls_back_preceding_insert (test_ops.PipelineTests.test_conflict_rolls_back_preceding_insert) ... ok
+test_exact_replay (test_ops.PipelineTests.test_exact_replay) ... ok
+test_exception_matrix (test_ops.PipelineTests.test_exception_matrix) ... ok
+test_formula_injection_guard (test_ops.PipelineTests.test_formula_injection_guard) ... ok
+test_positive_split_receipt_and_invoice (test_ops.PipelineTests.test_positive_split_receipt_and_invoice) ... ok
+test_reject_fractional_cent (test_ops.PipelineTests.test_reject_fractional_cent) ... ok
+test_reject_invalid_date_quantity_and_header (test_ops.PipelineTests.test_reject_invalid_date_quantity_and_header) ... ok
+test_reject_orphan (test_ops.PipelineTests.test_reject_orphan) ... ok
+test_review_history_and_snapshot_stale (test_ops.PipelineTests.test_review_history_and_snapshot_stale) ... ok
+test_workbook_formula_and_cached_results (test_ops.PipelineTests.test_workbook_formula_and_cached_results) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.238s
+
+OK

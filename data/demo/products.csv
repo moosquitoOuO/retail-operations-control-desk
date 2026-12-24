@@ -1,0 +1,5 @@
+sku,name,opening_qty,reorder_point
+A,Notebook,30,15
+B,Mailing box,10,20
+C,Shelf label,20,15
+D,Paper bag,0,10
