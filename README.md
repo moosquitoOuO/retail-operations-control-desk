@@ -1,4 +1,6 @@
 # Retail Operations Control Desk
+[![Local pipeline checks](https://github.com/moosquitoOuO/retail-operations-control-desk/actions/workflows/ci.yml/badge.svg)](https://github.com/moosquitoOuO/retail-operations-control-desk/actions/workflows/ci.yml)
+
 **Python • SQLite • Excel | local, synthetic portfolio project**
 
 An office-operations workflow that turns fictional supplier/retail CSV files into a reconciled invoice queue, inventory report and auditable Excel pack. It separates purchase-order authority, goods receipt and supplier billing. It does not connect to an ERP, authorize payments, or claim real savings.
@@ -104,4 +106,4 @@ The repository includes a push/pull-request GitHub Actions workflow that runs th
 python -m unittest discover -s tests -v
 python scripts/verify_demo.py
 ```
-The smoke test creates a temporary database, asserts first-load and replay counts, checks financial totals in integer cents, verifies SQLite integrity, and independently opens the newly generated XLSX to inspect sheet structure, formulas, cached values and charts. The workflow configuration alone does not demonstrate a successful GitHub Actions run; check the repository's Actions tab for actual run status.
+The smoke test creates a temporary database, asserts first-load and replay counts, checks financial totals in integer cents, verifies SQLite integrity, and independently opens the newly generated XLSX to inspect sheet structure, formulas, cached values and charts. The [verified hosted GitHub Actions run #51517180885](https://github.com/moosquitoOuO/retail-operations-control-desk/actions/runs/51517180885) completed successfully for commit `17384a5674fd821b939d51a15fe21c9e0a4843bb` on both Python 3.10 and 3.12. The regression suite (10 tests per version) and fresh CLI pipeline, replay, SQLite integrity and XLSX structural checks passed. The badge reflects the workflow's current status; the linked run is historical evidence for that exact revision. This does not establish desktop Excel rendering, production effectiveness, or the portfolio owner's personal demonstration of the project.
